@@ -1,11 +1,4 @@
 on:
   workflow_dispatch:
     inputs:
-      name:
-        required: true
-      prompt:
-        required: true
-      package:
-        required: true
-      job_id:
-        required: true
+build
